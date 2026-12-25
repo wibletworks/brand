@@ -42,7 +42,7 @@ button{cursor:pointer}
 .bar :focus-visible{outline-color:var(--news)}
 /* front page */
 #press{padding:clamp(16px,2.4vw,36px) var(--g) clamp(28px,3vw,48px);overflow:clip}
-#press h1 img{width:100%}.nt{display:none!important}[data-shift=night] .nt{display:block!important}[data-shift=night] .dy{display:none!important}
+#press h1 img{width:100%;height:auto}.nt{display:none!important}[data-shift=night] .nt{display:block!important}[data-shift=night] .dy{display:none!important}
 .strap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.1em 1.5em;margin-top:clamp(10px,1.3vw,20px);padding:.5em 0;border-top:6px solid;border-bottom:2px solid;font-weight:600}
 .strap span{font-family:var(--mono);font-weight:500;font-size:.86em;font-feature-settings:"ss05"}
 .stage{position:relative;margin-top:clamp(8px,1vw,18px)}
@@ -77,7 +77,7 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 #crew header{padding:clamp(40px,6vw,88px) var(--g) clamp(24px,3vw,40px);color:var(--news)}
 .floor{display:grid;grid-template-columns:repeat(3,1fr)}
 .tile,#ink button{border-radius:0}.tile{position:relative;display:flex;flex-direction:column;border:0;padding:clamp(12px,1.6vw,26px);text-align:left;overflow:hidden;min-height:clamp(330px,43vw,640px)}
-.tile b{font:800 clamp(34px,6.3vw,104px)/.84 var(--sign);text-transform:uppercase}
+.tile b{font:800 clamp(34px,5.9vw,104px)/.84 var(--sign);text-transform:uppercase}
 .tile .art{flex:1;width:100%;height:0;min-height:0;margin:clamp(8px,1vw,18px) 0;transition:transform .25s}
 .tile:hover .art{transform:translateY(-6px)}
 .tile p{font-size:clamp(15px,1.25vw,19px);line-height:1.35;min-height:2.8em}
@@ -164,7 +164,7 @@ footer small{display:block;font-size:16px}
 </style></head>
 <body>
 <div class="bar"><a href="../" aria-label="Brand guide home"><img src="../marks/wordmark-reverse.svg" alt="Wiblet"></a>
-<nav aria-label="Sections"><a href="#wake">Wake one up</a><a href="#crew">Crew</a><a href="#ink">Ink</a><a href="#type">Type</a><a href="#poster">Posters</a><a href="#stick">Stickers</a></nav>
+<a href="../">Back to the guide</a><nav aria-label="Sections"><a href="#wake">Wake one up</a><a href="#crew">Crew</a><a href="#ink">Ink</a><a href="#type">Type</a><a href="#poster">Posters</a><a href="#stick">Stickers</a></nav>
 <button id="lamp" aria-pressed="false">Night Shift</button></div>
 <main>
 <section id="press" class="shifts">
