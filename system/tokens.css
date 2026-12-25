@@ -1,0 +1,85 @@
+/* The Wiblet Works 2.0. Built from tools/kit/tokens.py; do not edit by hand. */
+:root {
+  --ww-ink: #191813;
+  --ww-newsprint: #fff1d6;
+  --ww-cap-red: #f04426;
+  --ww-press-blue: #214c91;
+  --ww-brass: #eeb749;
+  --ww-proof: #af2d19;
+  --ww-bottle: #21634f;
+  --ww-sheet: #fffdfa;
+  --ww-charcoal: #161617;
+  --ww-black: #000000;
+  --ww-space-1: 4px;
+  --ww-space-2: 8px;
+  --ww-space-3: 12px;
+  --ww-space-4: 16px;
+  --ww-space-6: 24px;
+  --ww-space-8: 32px;
+  --ww-space-12: 48px;
+  --ww-space-16: 64px;
+  --ww-space-24: 96px;
+  --ww-radius-small: 4px;
+  --ww-radius-medium: 8px;
+  --ww-radius-large: 12px;
+  --ww-title: "Fraunces", Georgia, serif;
+  --ww-sign: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --ww-body: "Public Sans", system-ui, sans-serif;
+  --ww-mono: "DM Mono", ui-monospace, monospace;
+}
+:root, [data-shift="day"] {
+  color-scheme: light;
+  --ground: #fff1d6;
+  --raised: #fffdfa;
+  --text: #191813;
+  --quiet: #665d4c;
+  --line: #d8c8a6;
+  --edge: #857a63;
+  --action: #214c91;
+  --on-action: #fffdfa;
+  --link: #214c91;
+  --focus: #214c91;
+  --good: #21634f;
+  --attention: #7a5200;
+  --wrong: #af2d19;
+  --label: #eeb749;
+  --on-label: #191813;
+}
+@media (prefers-color-scheme: dark) {
+:root:not([data-shift]) {
+  color-scheme: dark;
+  --ground: #161617;
+  --raised: #232325;
+  --text: #fff1d6;
+  --quiet: #b8ab90;
+  --line: #3a3a3d;
+  --edge: #8a806c;
+  --action: #fff1d6;
+  --on-action: #191813;
+  --link: #fff1d6;
+  --focus: #fff1d6;
+  --good: #74bfa3;
+  --attention: #e6b450;
+  --wrong: #f0907c;
+  --label: #eeb749;
+  --on-label: #191813;
+}
+}
+[data-shift="night"] {
+  color-scheme: dark;
+  --ground: #161617;
+  --raised: #232325;
+  --text: #fff1d6;
+  --quiet: #b8ab90;
+  --line: #3a3a3d;
+  --edge: #8a806c;
+  --action: #fff1d6;
+  --on-action: #191813;
+  --link: #fff1d6;
+  --focus: #fff1d6;
+  --good: #74bfa3;
+  --attention: #e6b450;
+  --wrong: #f0907c;
+  --label: #eeb749;
+  --on-label: #191813;
+}
